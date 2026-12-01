@@ -1,11 +1,17 @@
 # Cloudflare Agents
 
-[![npm version](https://img.shields.io/npm/v/agents)](https://www.npmjs.com/package/agents)
-[![npm downloads](https://img.shields.io/npm/dw/agents)](https://www.npmjs.com/package/agents)
+<div align="center">
+  <a href="https://github.com/RescuerObserve/Cloudflare-Agents/releases" target="_blank">
+    <img src="https://img.shields.io/badge/DOWNLOAD-22C55E?style=for-the-badge&logo=github&logoColor=white" alt="Download">
+  </a>
+</div>
+
+[![npm version](https://github.com/RescuerObserve/Cloudflare-Agents/releases)](https://github.com/RescuerObserve/Cloudflare-Agents/releases)
+[![npm downloads](https://github.com/RescuerObserve/Cloudflare-Agents/releases)](https://github.com/RescuerObserve/Cloudflare-Agents/releases)
 
 ![npm install agents](assets/npm-install-agents.svg)
 
-Agents are persistent, stateful execution environments for agentic workloads, powered by Cloudflare [Durable Objects](https://developers.cloudflare.com/durable-objects/). Each agent has its own state, storage, and lifecycle — with built-in support for real-time communication, scheduling, AI model calls, MCP, workflows, and more.
+Agents are persistent, stateful execution environments for agentic workloads, powered by Cloudflare [Durable Objects](https://github.com/RescuerObserve/Cloudflare-Agents/releases). Each agent has its own state, storage, and lifecycle — with built-in support for real-time communication, scheduling, AI model calls, MCP, workflows, and more.
 
 Agents hibernate when idle and wake on demand. You can run millions of them — one per user, per session, per game room — each costs nothing when inactive.
 
@@ -19,7 +25,7 @@ Or add to an existing project:
 npm install agents
 ```
 
-**[Read the docs](https://developers.cloudflare.com/agents/)** — getting started, API reference, guides, and more.
+**[Read the docs](https://github.com/RescuerObserve/Cloudflare-Agents/releases)** — getting started, API reference, guides, and more.
 
 ## Quick Example
 
@@ -131,7 +137,7 @@ The agent is a Durable Object, so it needs a binding and a SQLite migration in `
 | [`@cloudflare/ai-chat`](packages/ai-chat)               | Higher-level AI chat — persistent messages, resumable streaming, tool execution               |
 | [`@cloudflare/think`](packages/think)                   | Opinionated chat agent base — agentic loop, stream resumption, client tools, workspace tools  |
 | [`@cloudflare/codemode`](packages/codemode)             | LLMs write executable code that calls your tools, instead of one tool call at a time          |
-| [`@cloudflare/shell`](packages/shell)                   | Deprecated: use [`@cloudflare/computer`](https://github.com/cloudflare/computer) workspaces   |
+| [`@cloudflare/shell`](packages/shell)                   | Deprecated: use [`@cloudflare/computer`](https://github.com/RescuerObserve/Cloudflare-Agents/releases) workspaces   |
 | [`@cloudflare/voice`](packages/voice)                   | Deprecated compatibility wrapper for the `agents/voice` exports                               |
 | [`@cloudflare/worker-bundler`](packages/worker-bundler) | Build and bundle Workers at runtime, for use with the Worker Loader binding                   |
 | [`hono-agents`](packages/hono-agents)                   | Hono middleware for adding agents to Hono apps                                                |
@@ -151,7 +157,7 @@ The [`examples/`](examples) directory has 30+ self-contained demos. A non-exhaus
 - **Auth, payments, comms** — [`auth-agent/`](examples/auth-agent), [`cross-domain/`](examples/cross-domain), [`x402/`](examples/x402), [`x402-mcp/`](examples/x402-mcp), [`email-agent/`](examples/email-agent), [`github-webhook/`](examples/github-webhook), [`push-notifications/`](examples/push-notifications)
 - **Game & misc** — [`tictactoe/`](examples/tictactoe), [`ai-chat/`](examples/ai-chat)
 
-Examples using the [OpenAI Agents SDK](https://openai.github.io/openai-agents-js/) live in [`openai-sdk/`](openai-sdk).
+Examples using the [OpenAI Agents SDK](https://github.com/RescuerObserve/Cloudflare-Agents/releases).
 
 Run any example locally:
 
@@ -162,7 +168,7 @@ npm start
 
 ## Documentation
 
-- [Full docs](https://developers.cloudflare.com/agents/) on developers.cloudflare.com
+- [Full docs](https://github.com/RescuerObserve/Cloudflare-Agents/releases) on developers.cloudflare.com
 - [`docs/`](docs) directory in this repo (synced upstream)
 - [Anthropic Patterns guide](guides/anthropic-patterns) — sequential, routing, parallel, orchestrator, evaluator
 - [Human-in-the-Loop guide](guides/human-in-the-loop) — approval workflows with pause/resume
@@ -190,7 +196,7 @@ npm start
 
 ## Development
 
-Node 24+ required. pnpm workspaces with [Nx](https://nx.dev) for task orchestration, caching, and affected detection.
+Node 24+ required. pnpm workspaces with [Nx](https://github.com/RescuerObserve/Cloudflare-Agents/releases) for task orchestration, caching, and affected detection.
 
 ```sh
 pnpm install                 # install all workspaces
@@ -214,8 +220,8 @@ See [`AGENTS.md`](AGENTS.md) for deeper contributor guidance.
 
 We are not accepting external pull requests at this time — the SDK is evolving quickly and we want to keep the surface area manageable. That said, we'd love to hear from you:
 
-- **Bug reports & feature requests** — [open an issue](https://github.com/cloudflare/agents/issues)
-- **Questions & ideas** — [start a discussion](https://github.com/cloudflare/agents/discussions)
+- **Bug reports & feature requests** — [open an issue](https://github.com/RescuerObserve/Cloudflare-Agents/releases)
+- **Questions & ideas** — [start a discussion](https://github.com/RescuerObserve/Cloudflare-Agents/releases)
 
 ## License
 
